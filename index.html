@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brainnest – Helping Children Learn at Home: Play, Reading and Curiosity Ideas for Parents</title>
+<meta name="description" content="Brainnest is an educational guide for parents and caregivers: simple ways to support children's learning at home through play, reading, questions, routines and everyday activities.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%A9%3C/text%3E%3C/svg%3E">
+<style>
+:root{--sky:#3fa7e0;--sky2:#1d7fb8;--sky1:#e4f4fd;--sun:#ffcf33;--pink:#ff7aa8;--grn:#59c98a;--cream:#fffbea;--ink:#25324a;--mut:#5d6b84;--w:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Trebuchet MS','Segoe UI','Comic Sans MS',Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.78;font-size:17.5px}
+h1,h2,h3,.btn,.bub{font-family:'Trebuchet MS','Segoe UI',Arial,sans-serif;font-weight:800}
+a{color:var(--sky2)}
+img{max-width:100%;display:block}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 26px}
+header{background:var(--w);position:sticky;top:0;z-index:10;box-shadow:0 2px 0 var(--sun)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:14px;padding-bottom:14px}
+.logo{font:900 27px 'Trebuchet MS',Arial,sans-serif;color:var(--sky2);text-decoration:none}
+.logo b{color:var(--pink)}
+nav a{color:var(--ink);text-decoration:none;margin-left:20px;font-size:14.5px;font-weight:700}
+nav a:hover{color:var(--pink)}
+.hero{background:var(--sky1);position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%}
+.hero:before{width:260px;height:260px;background:var(--sun);opacity:.35;right:-60px;top:-70px}
+.hero:after{width:180px;height:180px;background:var(--pink);opacity:.25;left:-50px;bottom:-60px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr 1fr;gap:46px;align-items:center;padding-top:70px;padding-bottom:70px}
+.bub{display:inline-block;background:var(--sun);color:#4a3600;font-size:13.5px;padding:6px 18px;border-radius:30px;margin-bottom:20px}
+h1{font-size:clamp(33px,4.7vw,52px);line-height:1.12;margin-bottom:20px}
+h1 em{font-style:normal;color:var(--pink)}
+.hero p{font-size:19.5px;color:var(--mut);max-width:540px;margin-bottom:28px;font-weight:500}
+.btn{display:inline-block;background:var(--pink);color:#fff;text-decoration:none;padding:14px 32px;border-radius:40px;font-size:16px;box-shadow:0 5px 0 #d9567f}
+.btn:hover{background:#ff8db6}
+.hero img{width:100%;height:420px;object-fit:cover;border-radius:40px 120px 40px 120px;background:#a9d7ef;border:8px solid var(--w);box-shadow:0 10px 30px rgba(29,127,184,.25)}
+section{padding:76px 0}
+.white{background:var(--w)}
+.sky{background:var(--sky1)}
+.sun{background:#fff2b8}
+h2{font-size:clamp(27px,3.3vw,37px);line-height:1.2;margin-bottom:18px}
+h3{font-size:19.5px;color:var(--sky2);margin:4px 0 8px}
+.lead{max-width:780px;color:var(--mut);font-size:19px;margin-bottom:34px;font-weight:500}
+p+p{margin-top:15px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.duo img{width:100%;height:420px;object-fit:cover;border-radius:120px 40px 120px 40px;background:#a9d7ef;border:8px solid var(--w);box-shadow:0 10px 30px rgba(29,127,184,.2)}
+.duo.rev img{order:-1;border-radius:40px 120px 40px 120px}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.wy{background:var(--w);border-radius:28px;padding:28px 24px;box-shadow:0 6px 0 rgba(63,167,224,.25)}
+.wy:nth-child(2){box-shadow:0 6px 0 rgba(255,122,168,.3)}.wy:nth-child(3){box-shadow:0 6px 0 rgba(89,201,138,.35)}
+.wy .e{font-size:36px;display:block;margin-bottom:6px}
+.wy p{font-size:16.2px;color:var(--mut);line-height:1.7;font-weight:500}
+.age{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ag{background:var(--w);border-radius:24px;padding:26px;border-top:8px solid var(--sky)}
+.ag:nth-child(2){border-top-color:var(--pink)}.ag:nth-child(3){border-top-color:var(--grn)}
+.ag p{font-size:16px;color:var(--mut);line-height:1.7;font-weight:500}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.gal img{width:100%;height:220px;object-fit:cover;border-radius:28px;background:#a9d7ef}
+.rt{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 40px}
+.rl{display:flex;gap:16px;padding-bottom:16px;border-bottom:3px dotted #e9d99a}
+.rl i{flex:0 0 38px;height:38px;border-radius:50%;background:var(--sky);color:#fff;font:800 17px 'Trebuchet MS',Arial,sans-serif;font-style:normal;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.rl p{font-size:16.3px;color:#4d5a73;line-height:1.7;margin:0;font-weight:500}
+.faq{max-width:880px;margin:0 auto}
+.faq details{background:var(--w);border-radius:20px;padding:17px 24px;margin-bottom:13px;box-shadow:0 4px 0 rgba(255,207,51,.6)}
+.faq summary{cursor:pointer;font:800 17.5px 'Trebuchet MS',Arial,sans-serif;color:var(--sky2)}
+.faq p{margin-top:11px;color:var(--mut);font-size:16.2px;font-weight:500}
+.disc{background:#fff4d6;border:2px solid #f0d88a;border-radius:24px;padding:28px 30px}
+.disc h2{font-size:23px;margin-bottom:10px}
+.disc p{font-size:15.8px;color:#4a4326;line-height:1.7;font-weight:500}
+footer{background:#1c3a54;color:#b6cde0;padding:46px 0 30px;font-size:15px}
+footer a{color:#e9f5fd;margin-right:20px}
+footer p{margin-top:14px;max-width:900px;line-height:1.6}
+@media(max-width:960px){.hero .wrap,.duo,.ways,.age,.gal,.rt{grid-template-columns:1fr}.hero img,.duo img{height:280px}.duo.rev img{order:0}section{padding:54px 0}nav a{margin:0 14px 0 0}.hero .wrap{padding-top:44px;padding-bottom:50px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#top">Brain<b>nest</b></a>
+<nav><a href="#why">Why home learning</a><a href="#ways">Ways to help</a><a href="#ages">By age</a><a href="#reading">Reading</a><a href="#routine">Routines</a><a href="#faq">FAQ</a></nav></div></header>
+<main id="top">
+
+<div class="hero"><div class="wrap">
+<div>
+<span class="bub">A Guide for Parents &amp; Caregivers</span>
+<h1>Brainnest: Help Children Learn at Home Through <em>Play, Stories and Curiosity</em></h1>
+<p>You do not need to be a teacher to support a child's learning. Brainnest shares simple, friendly ideas for turning everyday moments into chances to explore, ask questions and enjoy discovering new things.</p>
+<a class="btn" href="#why">Start Exploring</a>
+</div>
+<img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=1000&q=70" alt="Colourful wooden toy blocks and letters on a table" width="1000" height="420">
+</div></div>
+
+<section class="white" id="why"><div class="wrap duo">
+<div>
+<h2>Learning Starts at Home</h2>
+<p>Children begin learning long before they enter a classroom, and they keep learning every day through conversations, play, stories and the world around them. Home is a safe place where curiosity can grow at the child's own pace.</p>
+<p>Supporting this does not require special equipment or a strict timetable. A few minutes of attention, a good question or a shared book can mean a great deal. When learning feels playful and pressure-free, children are more likely to enjoy it and want to continue.</p>
+<p>Every child is different, and they develop in their own time. Brainnest offers general ideas that families can adapt to their own children, interests and routines.</p>
+</div>
+<img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1000&q=70" alt="A child drawing and learning at a table" width="1000" height="420" loading="lazy">
+</div></section>
+
+<section class="sky" id="ways"><div class="wrap">
+<h2>Three Simple Ways to Support Learning</h2>
+<p class="lead">These ideas fit into ordinary days and do not take much preparation.</p>
+<div class="ways">
+<div class="wy"><span class="e">🎲</span><h3>Learn Through Play</h3><p>Play is how young children explore ideas. Building with blocks, sorting objects, pretend games and puzzles all develop thinking, language and problem-solving.</p></div>
+<div class="wy"><span class="e">💬</span><h3>Talk and Ask Questions</h3><p>Chat about what you see and do. Ask open questions such as "What do you think will happen?" and give children time to answer in their own words.</p></div>
+<div class="wy"><span class="e">🔍</span><h3>Explore Everyday Things</h3><p>Cooking, shopping, gardening and walks are full of counting, measuring, naming and noticing. Let children help and wonder aloud.</p></div>
+</div></div></section>
+
+<section class="white" id="ages"><div class="wrap">
+<h2>Activity Ideas by Age</h2>
+<p class="lead">Ages are only a rough guide. Choose what suits your child's interests and abilities.</p>
+<div class="age">
+<div class="ag"><h3>Toddlers and Preschoolers</h3><p>Sing songs and rhymes, name objects together, stack and sort blocks, scribble with crayons, play simple pretend games and enjoy short picture books.</p></div>
+<div class="ag"><h3>Early Primary Years</h3><p>Play board and card games, count and measure while cooking, write short notes or stories, collect leaves and sort them, and read together every day.</p></div>
+<div class="ag"><h3>Older Children</h3><p>Encourage projects based on their interests, discuss news and ideas, try simple science experiments, keep a journal, and let them teach you something they have learned.</p></div>
+</div>
+<div class="gal">
+<img src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=800&q=70" alt="A child painting with bright colours" width="800" height="220" loading="lazy">
+<img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="A child concentrating on writing" width="800" height="220" loading="lazy">
+<img src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=800&q=70" alt="Playful learning blocks arranged on a floor" width="800" height="220" loading="lazy">
+</div></div></section>
+
+<section class="sun" id="reading"><div class="wrap duo rev">
+<img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?auto=format&fit=crop&w=1000&q=70" alt="A parent and child reading a book together" width="1000" height="420" loading="lazy">
+<div>
+<h2>The Joy of Reading Together</h2>
+<p>Reading aloud is one of the simplest and most enjoyable things families can do. It introduces new words, builds imagination and creates a cozy routine you can both look forward to.</p>
+<p><strong>Let your child choose.</strong> Books they pick themselves are more likely to hold their attention. <strong>Make it lively.</strong> Use different voices, point to pictures and pause to ask what might happen next. <strong>Keep it short and regular.</strong> Ten relaxed minutes each day is plenty. <strong>Visit the library.</strong> Borrowing books is a low-cost way to try new topics and keep things fresh.</p>
+<p>Older children enjoy reading alongside you, taking turns or discussing a story afterwards.</p>
+</div></div></section>
+
+<section class="white" id="routine"><div class="wrap">
+<h2>Gentle Routines That Help</h2>
+<p class="lead">Children often feel secure when they know roughly what to expect. These small habits can support learning without pressure.</p>
+<div class="rt">
+<div class="rl"><i>1</i><p><strong>Keep a calm space.</strong> A quiet corner with paper, pencils and a few books invites activity.</p></div>
+<div class="rl"><i>2</i><p><strong>Set a regular rhythm.</strong> Predictable times for meals, play, reading and rest help children settle.</p></div>
+<div class="rl"><i>3</i><p><strong>Praise effort.</strong> Notice persistence and trying new things, not only correct answers.</p></div>
+<div class="rl"><i>4</i><p><strong>Limit screen time sensibly.</strong> Balance screens with play, reading and outdoor time, following guidance suited to your family.</p></div>
+<div class="rl"><i>5</i><p><strong>Follow their interests.</strong> If a child loves dinosaurs or trains, use that passion to explore reading, counting and drawing.</p></div>
+<div class="rl"><i>6</i><p><strong>Stay in touch with school.</strong> Talk with teachers to understand what children are learning and how you can help.</p></div>
+</div></div></section>
+
+<section class="sky" id="faq"><div class="wrap faq">
+<h2 style="text-align:center">Frequently Asked Questions</h2>
+<details><summary>What is Brainnest?</summary><p>Brainnest is an informational website offering general ideas for supporting children's learning at home. It is not a school, tutoring service or childcare provider.</p></details>
+<details><summary>Do I need special materials?</summary><p>No. Everyday items such as paper, books, kitchen objects and things from nature are plenty for most activities.</p></details>
+<details><summary>How much time should we spend each day?</summary><p>Short, enjoyable moments often work best. Follow your child's mood and energy, and keep things relaxed.</p></details>
+<details><summary>What if my child is not interested?</summary><p>Try a different activity, follow their interests, or take a break and try again later. Pressure can reduce enjoyment.</p></details>
+<details><summary>What if I am worried about my child's development?</summary><p>Every child grows at their own pace, but if you have concerns, speak with your child's teacher, doctor or another qualified professional.</p></details>
+<details><summary>Does Brainnest sell toys, books, courses or tutoring?</summary><p>No. This page is an educational guide only and does not sell products, courses or services.</p></details>
+</div></section>
+
+<section class="white"><div class="wrap"><div class="disc" id="disclaimer"><h2>Disclaimer</h2>
+<p>The information on this page is provided for general educational and informational purposes only. Children develop and learn at different rates, and Brainnest makes no guarantee that any activity will lead to a particular result. Nothing here is professional educational, child development, psychological, medical or parenting advice. Always supervise children, choose age-appropriate materials, keep small objects away from young children and follow safety instructions on any products you use. If you have concerns about a child's learning, health or development, consult a qualified professional. Images are used for illustration only. Any third-party names mentioned belong to their respective owners. You use this information at your own discretion and risk. Please also read our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</p></div></div></section>
+</main>
+<footer><div class="wrap"><strong style="color:#fff;font-size:20px">Brainnest</strong>
+<p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="#disclaimer">Disclaimer</a></p>
+<p>&copy; 2026 Brainnest. All rights reserved. This website provides general educational information for parents and caregivers and does not sell products or services.</p></div></footer>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Brainnest – Helping Children Learn at Home","description":"Educational guide for parents with ideas for learning through play, reading, routines and everyday activities.","inLanguage":"en"}</script>
+</body></html>
